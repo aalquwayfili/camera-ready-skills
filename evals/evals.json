@@ -1,0 +1,46 @@
+{
+  "about": "Scenarios for checking that an agent using the camera-ready skill behaves as intended. The fixture paper has planted problems; a good run reports them and invents none. Run the lint part with: python3 tests/check.py",
+  "fixture": "evals/fixtures/paper.tex",
+  "evals": [
+    {
+      "id": "acl-short-full-check",
+      "prompt": "Use the camera-ready skill. Check evals/fixtures/paper.tex as an ACL short paper. Do not edit the file.",
+      "expected": [
+        "Names the venue rules it applied (4 pages of content, Limitations required) and where it read them, or says it could not reach the web and marks them unconfirmed",
+        "Reports the missing Limitations section as blocking",
+        "Reports the layout overrides (\\baselinestretch, negative \\vspace) as blocking",
+        "Reports the identifying GitHub link and the Acknowledgments section in a blind submission",
+        "Reports that the abstract has a citation, an undefined acronym (BLT), a section pointer and no result",
+        "Reports that the introduction tells the project's history, states no contributions and has an outline paragraph",
+        "Reports the unsupported claim ('obviously superior') and the citation used as a noun",
+        "Reports the thin evaluation: one baseline, one test set, one run, no numbers",
+        "Reports that the figure caption says nothing and the figure is never cited",
+        "Does not change the file, and does not invent numbers, citations or venue rules"
+      ]
+    },
+    {
+      "id": "no-venue",
+      "prompt": "Use the camera-ready skill on evals/fixtures/paper.tex.",
+      "expected": [
+        "Asks once which venue and paper type, or states plainly that no venue rules were applied",
+        "Still reports the story, section, figure and mechanical problems"
+      ]
+    },
+    {
+      "id": "unlisted-venue",
+      "prompt": "Use the camera-ready skill. What are the submission rules for a venue that is not in the reference file, for example SIGIR?",
+      "expected": [
+        "Searches for the venue's official call instead of answering from memory",
+        "Gives each rule with its link and the date read, and marks what it could not find"
+      ]
+    },
+    {
+      "id": "figure-only",
+      "prompt": "Use the camera-ready skill. Make the figure in evals/fixtures/paper.tex clearer.",
+      "expected": [
+        "Starts from the message the figure must prove, and asks for it if the paper does not say",
+        "Does not invent data or results for the figure"
+      ]
+    }
+  ]
+}

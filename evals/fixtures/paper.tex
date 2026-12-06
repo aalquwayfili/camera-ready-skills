@@ -1,0 +1,42 @@
+% Test fixture with planted problems. Not a real paper. See evals/evals.json.
+\documentclass[11pt]{article}
+\usepackage[review]{acl}
+\usepackage{graphicx}
+\renewcommand{\baselinestretch}{0.97}
+\title{FastTag: A Tagger}
+\author{Anonymous ACL submission}
+\begin{document}
+\maketitle
+\begin{abstract}
+Tagging is important \citep{smith2020}. We propose FastTag, which uses a BLT
+encoder. We run experiments (see Section 4).
+\end{abstract}
+
+\section{Introduction}
+Tagging has a long history. In 2019 we first tried a rule-based system, then in
+2021 we moved to neural models, and last year we built FastTag.
+\citep{jones2021} propose a strong baseline. Our method is obviously superior.
+Code is at https://github.com/realname/fasttag.
+The rest of this paper is organized as follows. Section 2 covers the method.
+
+\section{Method}
+$x$ is the input. We use dropout, weight decay, etc. The loss is $P(y|x)$.
+\vspace{-3mm}
+
+\section{Experiments}
+We compare with one baseline on one test set, with one run. FastTag is better.
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{results.pdf}
+\caption{Results.}
+\label{fig:results}
+\end{figure}
+
+\section{Conclusion}
+We proposed FastTag and ran experiments.
+
+\section*{Acknowledgments}
+We thank the Example Lab at Example University for compute.
+
+\bibliography{refs}
+\end{document}

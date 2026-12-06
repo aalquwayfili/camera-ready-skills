@@ -1,0 +1,4 @@
+interface:
+  display_name: "Camera Ready"
+  short_description: "Final pass on a research paper before anyone else reads it"
+  default_prompt: "Use $camera-ready to check my paper for NeurIPS before I send it to my co-authors."

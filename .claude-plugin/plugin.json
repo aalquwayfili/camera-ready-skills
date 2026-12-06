@@ -1,0 +1,22 @@
+{
+  "name": "camera-ready",
+  "description": "The last pass on a research paper for any top venue: story and section checks, a figure flow, venue rules and timing, a LaTeX lint",
+  "version": "1.1.0",
+  "author": {
+    "name": "aalquwayfili"
+  },
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "paper-writing",
+    "latex",
+    "figures",
+    "academic",
+    "neurips",
+    "acl",
+    "cvpr"
+  ],
+  "skills": [
+    "./skills/camera-ready"
+  ]
+}

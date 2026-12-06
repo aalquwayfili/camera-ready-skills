@@ -1,0 +1,28 @@
+{
+  "name": "camera-ready-skills",
+  "owner": {
+    "name": "aalquwayfili"
+  },
+  "metadata": {
+    "description": "The last pass on a research paper before a co-author or a reviewer reads it",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "camera-ready",
+      "source": "./",
+      "description": "The last pass on a research paper for any top venue: story and section checks, a figure flow, venue rules and timing, a LaTeX lint",
+      "author": {
+        "name": "aalquwayfili"
+      },
+      "keywords": [
+        "research",
+        "paper-writing",
+        "latex",
+        "figures",
+        "academic"
+      ],
+      "category": "workflow"
+    }
+  ]
+}
